@@ -69,9 +69,9 @@ void recvWithEndMarker() {
 The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
+|Expected Value (&Omega;)|Maximum Value (&Omega;)|Minimum Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
+|----------|----------|----------|----------|----------|
+|100K|99.89K|Yes|10*10^4|
 |21|45|No|
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
